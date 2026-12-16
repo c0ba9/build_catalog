@@ -1,29 +1,38 @@
 # Виртуальное окружение
 venv/
+.venv/
 env/
-ENV/
 
-media/
-
-# Кэш Python
-__pycache__/
-*.py[cod]
-*$py.class
+.env
+.env.local
 
 # База данных (если вы не хотите закидывать локальную БД)
 db.sqlite3
 db.sqlite3-journal
+*.sqlite3
+backup.sql
+fresh_dump.json
+datadump.json
+*.dump
 
-# Загружаемые пользователями медиафайлы (картинки товаров)
+staticfiles/
 media/
+
+# Кэш Python
+*.pyc
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
 
 # Настройки IDE / редакторов
 .vscode/
 .idea/
+.DS_Store
+Thumbs.db
 
 # Логи и временные файлы
 *.log
-.env
-.env.local
 repomix-output.xml
-datadump.json
+.dsh-token-frugal/

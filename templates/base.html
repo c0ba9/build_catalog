@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}Кровельные и стеновые материалы в Гомеле | ИП Поддубская Е.И.{% endblock %}</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+    <title>{% block title %}ROOFNOV{% endblock %}</title>
+    <link rel="icon" type="image/png" href="{% static 'img/logo_tabs.png' %}">
     <link rel="stylesheet" href="{% static 'library/Font-Awesome/css/font-awesome.min.css' %}">
     <link rel="stylesheet" href="{% static 'style.css' %}">
     {% block extra_head %}{% endblock %}
@@ -25,11 +25,11 @@
                     </div>
                     <div class="icon-box">
                         <div class="icon"><i class="fa fa-map-marker"></i></div>
-                        <span class="icon-text">ул. Текстильная 10Б, Гомель, Беларусь</span>
+                        <span class="icon-text">ул. Барыкина д 309-1, Гомель, Беларусь</span>
                     </div>
                     <div class="icon-box">
                         <div class="icon"><i class="fa fa-clock-o"></i></div>
-                        <span class="icon-text">8:30 - 17:30 (Пн - Пт)</span>
+                        <span class="icon-text">9:00 - 17:00 (Пн - Пт)</span>
                     </div>
                 </div>
             </div>
@@ -42,10 +42,12 @@
                     <div class="col-md-5">
                         <div class="site-logo">
                             <a href="{% url 'home' %}" class="custom-logo-badge-link" rel="home">
-                                <div class="logo-ip-badge">ИП</div>
+                                <img src="{% static 'img/logo.png' %}" alt="ROOFNOV" class="logo-img-left">
                                 <div class="logo-text-group">
-                                    <div class="logo-text-title">СТРОИТЕЛЬНЫЕ МАТЕРИАЛЫ</div>
-                                    <div class="logo-text-sub">ИП Поддубская Е.И. • г. Гомель, ул. Текстильная 10Б</div>
+                                    <div class="logo-text-title">
+                                        <span class="text-dark">ROOF</span><span class="text-green">NOV</span>
+                                    </div>
+                                    <div class="logo-text-sub">КРОВЕЛЬНЫЕ И СТЕНОВЫЕ МАТЕРИАЛЫ</div>
                                 </div>
                             </a>
                         </div>
@@ -135,7 +137,7 @@
                         <tr><th>День</th><th>Время</th></tr>
                     </thead>
                     <tbody>
-                        <tr><td>Пн - Пт</td><td>08:30 - 17:30</td></tr>
+                        <tr><td>Пн - Пт</td><td>09:00 - 17:00</td></tr>
                         <tr><td>Сб - Вс</td><td>Выходной</td></tr>
                     </tbody>
                 </table>
@@ -145,7 +147,7 @@
                 <h3>Контакты</h3>
                 <p><i class="fa fa-phone"></i> +375 (29) 677-77-46 (A1, Viber)</p>
                 <p><i class="fa fa-envelope"></i> sm6777746@mail.ru</p>
-                <p><i class="fa fa-map-marker"></i> ул. Текстильная 10Б, Гомель, Беларусь</p>
+                <p><i class="fa fa-map-marker"></i> ул. Барыкина д 309-1, Гомель, Беларусь</p>
                 <p><i class="fa fa-user-circle"></i> Контактное лицо: Виктор Леонидович</p>
             </div>
         </div>
