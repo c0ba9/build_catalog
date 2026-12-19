@@ -3,11 +3,29 @@
 
 {% block title %}
     {% if query %}
-        Поиск: {{ query }} | Каталог продукции | ИП Поддубская Е.И.
+        Поиск: {{ query }} | Каталог продукции | ROOFNOV
     {% elif category %}
-        {{ category.name }} — каталог, цены в Гомеле | ИП Поддубская Е.И.
+        {{ category.name }} в Гомеле — цены и каталог | ROOFNOV
     {% else %}
-        Каталог продукции | ИП Поддубская Е.И.
+        Каталог продукции | ROOFNOV
+    {% endif %}
+{% endblock %}
+
+{% block description %}
+    {% if query %}
+        Результаты поиска по запросу «{{ query }}» в каталоге кровельных материалов ROOFNOV в Гомеле.
+    {% elif category %}
+        {{ category.name }} в Гомеле — каталог, цены, подбор и доставка. ROOFNOV.
+    {% else %}
+        Каталог кровельных и стеновых материалов в Гомеле. Металлочерепица, профнастил, заборы, водостоки. ROOFNOV.
+    {% endif %}
+{% endblock %}
+
+{% block canonical %}
+    {% if category %}
+        https://roofnov.by{{ category.get_absolute_url }}
+    {% else %}
+        https://roofnov.by{{ request.path }}
     {% endif %}
 {% endblock %}
 

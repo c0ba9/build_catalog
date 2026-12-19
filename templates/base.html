@@ -4,10 +4,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}ROOFNOV{% endblock %}</title>
+
+    <title>{% block title %}ROOFNOV — кровельные и стеновые материалы в Гомеле{% endblock %}</title>
+
+    <meta name="description" content="{% block description %}Купить металлочерепицу, профнастил и кровельные материалы в Гомеле. Подбор продукции, консультация, расчет и доставка по Гомелю и области{% endblock %}">
+
+    <meta name="keywords" content="{% block keywords %}металлочерепица, профнастил, кровельные материалы, Гомель{% endblock %}">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="{% block canonical %}https://roofnov.by{{ request.path }}{% endblock %}">
     <link rel="icon" type="image/png" href="{% static 'img/logo_tabs.png' %}">
     <link rel="stylesheet" href="{% static 'library/Font-Awesome/css/font-awesome.min.css' %}">
     <link rel="stylesheet" href="{% static 'style.css' %}">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ROOFNOV",
+      "description": "Кровельные и стеновые материалы в Гомеле",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Барыкина, д. 309-1",
+        "addressLocality": "Гомель",
+        "addressCountry": "BY"
+      },
+      "telephone": "+375296777746",
+      "email": "sm6777746@mail.ru",
+      "openingHours": "Mo-Fr 09:00-17:00",
+      "url": "https://roofnov.by"
+    }
+    </script>
+
     {% block extra_head %}{% endblock %}
 </head>
 <body>

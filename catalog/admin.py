@@ -57,6 +57,10 @@ class CategoryAdmin(admin.ModelAdmin):
             base_fields.append('image')
             if obj and getattr(obj, 'image', None) and bool(getattr(obj.image, 'name', None)):
                 base_fields.append('image_preview_large')
+        # SEO-поля
+        for seo_field in ('seo_title', 'seo_description', 'seo_keywords'):
+            if any(f.name == seo_field for f in self.model._meta.fields):
+                base_fields.append(seo_field)
         return base_fields
 
     def get_readonly_fields(self, request, obj=None):

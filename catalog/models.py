@@ -41,6 +41,11 @@ class Category(models.Model):
     )
     image = models.ImageField('Изображение (плитка в каталоге)', upload_to='categories/', blank=True, null=True)
 
+    # SEO-поля
+    seo_title = models.CharField('SEO Title', max_length=255, blank=True)
+    seo_description = models.TextField('SEO Description', blank=True)
+    seo_keywords = models.CharField('SEO Keywords', max_length=500, blank=True)    
+
     class Meta:
         verbose_name = 'Категория'
         verbose_name_plural = 'Категории'

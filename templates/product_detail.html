@@ -1,7 +1,11 @@
 {% extends 'base.html' %}
 {% load static %}
 
-{% block title %}{{ product.title }} — купить в Гомеле | ИП Поддубская Е.И.{% endblock %}
+{% block title %}{{ product.title }} — купить в Гомеле | ROOFNOV{% endblock %}
+
+{% block description %}{{ product.title }} в Гомеле: цена, наличие, консультация и доставка. {{ category.name }} от ROOFNOV.{% endblock %}
+
+{% block keywords %}{{ product.title }}, {{ category.name }}, купить в Гомеле, ROOFNOV{% endblock %}
 
 {% block content %}
 <div class="container" style="padding-top: 20px; padding-bottom: 40px;">
