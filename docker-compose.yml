@@ -17,6 +17,7 @@ services:
     volumes:
       - .:/app
       - static_volume:/app/staticfiles
+      - media_volume:/app/media
     environment:
       - DJANGO_SECRET_KEY=${DJANGO_SECRET_KEY}
       - DJANGO_DEBUG=${DJANGO_DEBUG}
@@ -32,3 +33,4 @@ services:
 volumes:
   postgres_data:
   static_volume:
+  media_volume:
