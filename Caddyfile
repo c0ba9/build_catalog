@@ -1,0 +1,15 @@
+roofnov.by, www.roofnov.by {
+    encode gzip
+
+    handle_path /static/* {
+        root * /usr/share/caddy/static
+        file_server
+    }
+
+    handle_path /media/* {
+        root * /usr/share/caddy/media
+        file_server
+    }
+
+    reverse_proxy web:8000
+}

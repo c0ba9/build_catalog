@@ -13,6 +13,7 @@ db.sqlite3-journal
 backup.sql
 fresh_dump.json
 datadump.json
+full_dump.json
 *.dump
 
 staticfiles/
