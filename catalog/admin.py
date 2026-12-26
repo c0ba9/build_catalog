@@ -30,7 +30,8 @@ def _has_category_image_column():
 
 @admin.register(Category)
 class CategoryAdmin(admin.ModelAdmin):
-    list_display = ('name', 'image_thumbnail', 'parent', 'slug', 'children_count')
+    list_display = ('name', 'sort_order', 'image_thumbnail', 'parent', 'slug', 'children_count')
+    list_editable = ('sort_order',)
     list_display_links = ('name', 'image_thumbnail')
     prepopulated_fields = {'slug': ('name',)}
     list_filter = ('parent',)
@@ -58,7 +59,7 @@ class CategoryAdmin(admin.ModelAdmin):
             if obj and getattr(obj, 'image', None) and bool(getattr(obj.image, 'name', None)):
                 base_fields.append('image_preview_large')
         # SEO-поля
-        for seo_field in ('seo_title', 'seo_description', 'seo_keywords'):
+        for seo_field in ('seo_title', 'seo_description', 'seo_keywords', 'sort_order'):
             if any(f.name == seo_field for f in self.model._meta.fields):
                 base_fields.append(seo_field)
         return base_fields

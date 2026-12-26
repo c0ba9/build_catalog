@@ -46,9 +46,13 @@ class Category(models.Model):
     seo_description = models.TextField('SEO Description', blank=True)
     seo_keywords = models.CharField('SEO Keywords', max_length=500, blank=True)    
 
+    # Сортировка
+    sort_order = models.PositiveIntegerField('Порядок сортировки', default=0)
+
     class Meta:
         verbose_name = 'Категория'
         verbose_name_plural = 'Категории'
+        ordering = ['sort_order', 'id']
 
     def __str__(self):
         if self.parent and self.parent_id != self.id:
